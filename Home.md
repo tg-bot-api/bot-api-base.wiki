@@ -6,19 +6,19 @@ Allowed methods:
 |answer|AnswerCallbackQueryMethod, AnswerInlineQueryMethod, AnswerPreCheckoutQueryMethod, AnswerShippingQueryMethod|bool|
 |create|CreateNewStickerSetMethod|bool|
 |delete|DeleteChatPhotoMethod, DeleteChatStickerSetMethod, DeleteMessageMethod, DeleteStickerFromSetMethod, DeleteWebhookMethod|bool|
-|edit|||
-|forward|||
-|kick|||
-|leave|||
-|pin|||
-|promote|||
-|restrict|||
-|send|||
-|set|||
-|stop|||
-|unban|||
-|unpin|||
-|upload|||
+|edit|EditMessageCaptionMethod, EditMessageLiveLocationMethod, EditMessageMediaMethod, EditMessageReplyMarkupMethod, EditMessageTextMethod|bool|
+|forward|ForwardMethod|MessageType|
+|kick|KickChatMemberMethod|bool|
+|leave|LeaveChatMethod|bool|
+|pin|PinChatMessageMethod|bool|
+|promote|PromoteChatMemberMethod|bool|
+|restrict|RestrictChatMemberMethod|bool|
+|send|SendPhotoMethod, SendAudioMethod, SendDocumentMethod, SendVideoMethod, SendAnimationMethod, SendVoiceMethod, SendVideoNoteMethod, SendGameMethod, SendInvoiceMethod, SendLocationMethod, SendVenueMethod, SendContactMethod, SendStickerMethod, SendMessageMethod|MessageType|
+|set|SetChatDescriptionMethod, SetChatPhotoMethod, SetChatStickerSetMethod, SetChatTitleMethod, SetGameScoreMethod, SetStickerPositionInSetMethod, SetWebhookMethod, SetPassportDataErrorsMethod|bool|
+|stop|StopMessageLiveLocationMethod||
+|unban|UnbanChatMemberMethod||
+|unpin|UnpinChatMessageMethod||
+|upload|uploadStickerFile|FileType|
 |exportChatInviteLink|||
 |sendChatAction|||
 |getUpdates|V|B|
