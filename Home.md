@@ -5,41 +5,28 @@ Allowed methods:
 |add|||
 |answer|||
 |create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
-|create|||
+|delete|||
+|edit|||
+|forward|||
+|kick|||
+|leave|||
+|pin|||
+|promote|||
+|restrict|||
+|send|||
+|set|||
+|stop|||
+|unban|||
+|unpin|||
+|upload|||
+|exportChatInviteLink|||
+|sendChatAction|||
+|A|V|B|
+|A|V|B|
+|A|V|B|
+|A|V|B|
+|A|V|B|
 
-* `create`
-* `delete`
-* `edit`
-* `forward`
-* `kick`
-* `leave`
-* `pin`
-* `promote`
-* `restrict`
-* `send`
-* `set`
-* `stop`
-* `unban`
-* `unpin`
-* `upload`
-* `exportChatInviteLink`
-* `sendChatAction`
 * `getUpdates`
 * `getMe`
 * `getUserProfilePhotos`
