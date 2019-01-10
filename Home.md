@@ -15,22 +15,23 @@ Allowed methods:
 |restrict|RestrictChatMemberMethod|bool|
 |send|SendPhotoMethod, SendAudioMethod, SendDocumentMethod, SendVideoMethod, SendAnimationMethod, SendVoiceMethod, SendVideoNoteMethod, SendGameMethod, SendInvoiceMethod, SendLocationMethod, SendVenueMethod, SendContactMethod, SendStickerMethod, SendMessageMethod|MessageType|
 |set|SetChatDescriptionMethod, SetChatPhotoMethod, SetChatStickerSetMethod, SetChatTitleMethod, SetGameScoreMethod, SetStickerPositionInSetMethod, SetWebhookMethod, SetPassportDataErrorsMethod|bool|
-|stop|StopMessageLiveLocationMethod||
-|unban|UnbanChatMemberMethod||
-|unpin|UnpinChatMessageMethod||
+|stop|StopMessageLiveLocationMethod|bool|
+|unban|UnbanChatMemberMethod|bool|
+|unpin|UnpinChatMessageMethod|bool|
 |upload|uploadStickerFile|FileType|
-|exportChatInviteLink|||
-|sendChatAction|||
-|getUpdates|V|B|
-|getMe|V|B|
-|getUserProfilePhotos|V|B|
-|getWebhookInfo|V|B|
-|getChatMembersCount|V|B|
-|getChat|V|B|
-|getChatAdministrators|V|B|
-|getChatMember|V|B|
-|getGameHighScores|V|B|
-|getStickerSet|V|B|
-|sendMediaGroup|V|B|
-|getAbsoluteFilePath|V|B|
-|call|V|B|
+|exportChatInviteLink|ExportChatInviteLinkMethod|string|
+|sendChatAction|SendChatActionMethod|bool|
+|getUpdates|GetUpdatesMethod|UpdateType[]|
+|getMe|GetMeMethod|UserType|
+|getUserProfilePhotos|GetUserProfilePhotosMethod|UserProfilePhotosType|
+|getWebhookInfo|GetWebhookInfoMethod|WebhookInfoType|
+|getChatMembersCount|GetChatMembersCountMethod|int|
+|getChat|GetChatMethod|ChatType|
+|getChatAdministrators|GetChatAdministratorsMethod|ChatMemberType[]|
+|getChatMember|GetChatMemberMethod|ChatMemberType|
+|getGameHighScores|GameHighScoreType[]|GameHighScoreType[]|
+|getStickerSet|GetStickerSetMethod|StickerSetType|
+|getFile|GetFileMethod|FileType|
+|sendMediaGroup|sendMediaGroup|MessageType[]|
+|getAbsoluteFilePath|FileType|string|
+|call($method, [string $type])|any method class, [optional expected type]|array or excepted type object|
